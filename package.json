@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.12",
+    "bootstrap": "^5.3.8",
+    "flowbite": "^3.1.2",
+    "tailwindcss": "^4.1.12"
+  },
+  "scripts": {
+    "dev": "npx @tailwindcss/cli -i ./css/input.css -o ./css/output.css --watch"
+  }
+}
